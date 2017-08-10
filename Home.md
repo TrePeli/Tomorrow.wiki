@@ -1,0 +1,10 @@
+# Game Concept
+*“Tomorrow is unknown.”*
+
+Tomorrow serves as a condensed view of how and what we can make of ourselves. Tying in with Kalevala, the game borrows characters, elements, and items from the Finnish Epic and uses it to bring out the idea of how history and our current actions can shape the future.
+
+The objective of the game is to unlock augmented black boxes scattered around the Tampere3 (T3) university campuses. This is done by finding and combining augmented items (also scattered around the campuses), and using them to cast spells to open the boxes. When a box is opened, a piece of history is released from it, which transforms into a piece of ‘Tomorrow’ (the future) as it floats up into the sky. The pieces form an island in the sky. When all the pieces have been successfully unlocked, ‘Tomorrow’ is complete and it descends to the ground in a spectacular AR finale. 
+
+Players in this game will go around Tampere3, as individuals or as a team, collecting items and making all possible combinations they could – ultimately unveiling a singular component (spells) that could be used to unlock one of the black boxes in Tampere3 compounds. 
+
+The game is meant to encourage exploration of the T3 campuses, so game mechanics make it desirable to combine items from different campuses. This is done be programmatically keeping track of the origin (spawn point) of all items that compose a combined item. A certain number of items are spawned at each university (TAMK, TUT, or UTA) per unit time, depending on the amount of play activity that happens. Items are then kept in the game world as they are combined to make stronger items. Only one item can be used at a time on a box, and it is used via a physical movement by the player, which is determined using the internal hardware data of the device. This is called a spell. Black boxes are of different levels, so it may be necessary to use multiple spells by multiple people to unlock a single box. When a box is opened, every player who contributed to opening that box gets rewarded with a special item.
