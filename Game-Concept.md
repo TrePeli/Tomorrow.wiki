@@ -1,4 +1,3 @@
-# Game Concept
 *“Tomorrow is unknown.”*
 
 Tomorrow serves as a condensed view of how and what we can make of ourselves. Tying in with Kalevala, the game borrows characters, elements, and items from the Finnish Epic and uses it to bring out the idea of how history and our current actions can shape the future.
